@@ -1,6 +1,6 @@
 <div align="center">
 
-# Manuel
+# Manuel Morales Molina
 
 <a href="https://github.com/manuelmm11">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Computer+Engineering+student+%40+UGR;Linux+%C2%B7+Networks+%C2%B7+Security;Open+to+internships" alt="Computer Engineering student at UGR · Linux · Networks · Security · Open to internships" />

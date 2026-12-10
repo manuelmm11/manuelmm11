@@ -3,14 +3,13 @@
 # Manuel
 
 <a href="https://github.com/manuelmm11">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Computer+Engineering+student+%40+UGR;Systems%2C+infrastructure+%26+security;Learning+by+building+%E2%80%94+and+documenting+it" alt="Computer Engineering student at UGR · Systems, infrastructure & security · Learning by building and documenting it" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Computer+Engineering+student+%40+UGR;Linux+%C2%B7+Networks+%C2%B7+Security;Open+to+internships" alt="Computer Engineering student at UGR · Linux · Networks · Security · Open to internships" />
 </a>
 
 📍 Granada, Spain
 
-<!-- Descomenta cuando tengas la URL de LinkedIn:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO/)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manuel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-morales-95525b450/)
+[![Email](https://img.shields.io/badge/Email-manuelmoramoli%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:manuelmoramoli@gmail.com)
 
 </div>
 
@@ -18,13 +17,13 @@
 
 ### About me
 
-I'm a third-year Computer Engineering student at the **University of Granada**. I'm most interested in how systems are built, run and kept safe, and I'm working towards a career in **cybersecurity**. For now I'm exploring its different areas before choosing one.
+Third-year Computer Engineering student at the **University of Granada**.
 
-I learn best by building things end to end: setting up the infrastructure, measuring how it behaves and writing down what I found. This profile collects that work as I go.
+I like understanding how systems behave in practice: how they're deployed, how you monitor them and what happens when something goes wrong. That's what got me into **cybersecurity**, the field I want to build my career in.
 
-- 🔭 **Currently:** turning my university projects into documented, reproducible repositories
-- 🌱 **Learning:** Python, in depth
-- 📫 **Reach me:** through LinkedIn (coming soon) or by opening an issue in any of my repositories
+- 🛡️ **Interests:** cybersecurity, Linux systems, networking and infrastructure
+- 💼 **Open to:** internships and student roles in security or systems
+- 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/manuel-morales-95525b450/) or [manuelmoramoli@gmail.com](mailto:manuelmoramoli@gmail.com)
 
 ---
 
@@ -55,47 +54,24 @@ I learn best by building things end to end: setting up the infrastructure, measu
 
 ### Tech stack
 
-**Languages I work with**
+<img src="assets/stack-languages.svg" width="100%" alt="Languages: C++, C, Java, JavaScript, Ruby, Python, Bash, SQL, x86-64 assembly, R" />
 
-<img src="https://skillicons.dev/icons?i=cpp,js,ruby&theme=dark" alt="C++, JavaScript, Ruby" />
+<img src="assets/stack-systems.svg" width="100%" alt="Systems and infrastructure: Linux, Debian, AlmaLinux, Ubuntu, Docker, Ansible, GitHub Actions, Traefik, Prometheus, Grafana, Zabbix" />
 
-**Currently learning**
+<img src="assets/stack-security.svg" width="100%" alt="Networking and security: Wireshark, MikroTik, nftables, fail2ban, Apache, TLS/HTTPS, MITRE ATT&CK" />
 
-<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
+<img src="assets/stack-databases.svg" width="100%" alt="Databases: PostgreSQL, Redis, Oracle" />
 
-**Also used in coursework:** C · Java · Bash · SQL & PL/SQL · x86-64 assembly · R · GDScript
-
-**Systems & infrastructure**
-
-<img src="https://skillicons.dev/icons?i=linux,docker,ansible,githubactions,prometheus,grafana&theme=dark" alt="Linux, Docker, Ansible, GitHub Actions, Prometheus, Grafana" />
-
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
-
-**Networking & security**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![nftables](https://img.shields.io/badge/nftables-555?style=flat-square)
-![fail2ban](https://img.shields.io/badge/fail2ban-555?style=flat-square)
-![TLS](https://img.shields.io/badge/TLS%20%2F%20HTTPS-555?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-555?style=flat-square)
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="PostgreSQL, Redis" />
-
-![Oracle Database](https://img.shields.io/badge/Oracle%20Database-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,latex&theme=dark" alt="Git, GitHub, VS Code, LaTeX" />
+<img src="assets/stack-tools.svg" width="100%" alt="Tools: Git, GitHub, VS Code, LaTeX, VirtualBox, Godot, k6, JMeter" />
 
 ---
 
-### What I've studied so far
+### Education
+
+**B.Sc. in Computer Engineering**, University of Granada · *2024 – present*
 
 <details>
-<summary>Computer Engineering at the University of Granada (click to expand)</summary>
+<summary>Relevant coursework (click to expand)</summary>
 
 <br>
 
@@ -103,7 +79,7 @@ I learn best by building things end to end: setting up the infrastructure, measu
 |---|---|---|
 | 💻 Programming | Programming Fundamentals, Programming Methodology, Data Structures, Object-Oriented Programming & Design, Algorithm Design & Analysis | C++, Java, Ruby |
 | ⚙️ Computer systems | Computer Technology & Organization, Computer Structure, Computer Architecture, Operating Systems, Concurrent & Distributed Systems | x86-64 assembly, C, OpenMP, POSIX threads, MPI |
-| 🌐 Networks & servers | Computer Networks, Server Engineering | MikroTik RouterOS, Wireshark, Apache, TLS, RAID & LVM, Ansible, Zabbix, Phoronix, JMeter, AlmaLinux, Debian |
+| 🌐 Networks & servers | Computer Networks, Server Engineering | MikroTik RouterOS, Wireshark, Apache, TLS, RAID & LVM, Ansible, Zabbix, Phoronix, JMeter |
 | 🗄️ Data & information systems | Database Fundamentals, Information Systems Design & Development | SQL, Oracle, PL/SQL, Oracle APEX, Python |
 | 🧠 Artificial intelligence | Artificial Intelligence (search, A*, Minimax with alpha-beta pruning, intelligent agents) | C++ |
 | 🏗️ Software engineering | Software Engineering Fundamentals (requirements, UML) | Visual Paradigm |

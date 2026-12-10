@@ -8,8 +8,8 @@
 
 📍 Granada, Spain
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manuel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-morales-95525b450/)
-[![Email](https://img.shields.io/badge/Email-manuelmoramoli%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:manuelmoramoli@gmail.com)
+<a href="https://www.linkedin.com/in/manuelmoramoli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:manuelmoramoli@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -23,7 +23,7 @@ I like understanding how systems behave in practice: how they're deployed, how y
 
 - 🛡️ **Interests:** cybersecurity, Linux systems, networking and infrastructure
 - 💼 **Open to:** internships and student roles in security or systems
-- 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/manuel-morales-95525b450/) or [manuelmoramoli@gmail.com](mailto:manuelmoramoli@gmail.com)
+- 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/manuelmoramoli/) or [manuelmoramoli@gmail.com](mailto:manuelmoramoli@gmail.com)
 
 ---
 

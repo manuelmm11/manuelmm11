@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Manuel 👋
+# Hi, I'm Manuel
 
 <a href="https://github.com/manuelmm11">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Computer+Engineering+student+%40+UGR+%F0%9F%87%AA%F0%9F%87%B8;Aspiring+cybersecurity+engineer+%F0%9F%9B%A1%EF%B8%8F;Blue+team+%C2%B7+Detection+%C2%B7+Observability;I+build+labs%2C+break+them+and+fix+them" alt="Typing SVG" />

@@ -3,7 +3,7 @@
 # Hi, I'm Manuel
 
 <a href="https://github.com/manuelmm11">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Computer+Engineering+student+%40+UGR+%F0%9F%87%AA%F0%9F%87%B8;Aspiring+cybersecurity+engineer+%F0%9F%9B%A1%EF%B8%8F;Blue+team+%C2%B7+Detection+%C2%B7+Observability;I+build+labs%2C+break+them+and+fix+them" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Computer+Engineering+student+%40+UGR+%F0%9F%87%AA%F0%9F%87%B8;Passionate+about+cybersecurity+%F0%9F%9B%A1%EF%B8%8F;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 </div>
@@ -13,10 +13,10 @@
 ### 🧑‍💻 About me
 
 - 🎓 3rd-year **Computer Engineering** student at the **University of Granada** (Spain)
-- 🛡️ Heading towards **cybersecurity**: blue team, detection engineering, hardening, incident response
-- 🧠 Also into **AI, algorithms, computer architecture, statistics and databases**
-- 🔭 Currently building security and observability labs and mapping attacks to **MITRE ATT&CK**
-- 🌱 Learning: **Python** for security tooling and data, and detection rules (LogQL, PromQL)
+- 🛡️ Passionate about **cybersecurity**, and exploring its different areas before choosing my path
+- 🧠 Also into **artificial intelligence, algorithms, computer architecture, statistics and databases**
+- 🔭 I learn by building hands-on projects and documenting them properly
+- 🌱 Always learning something new
 
 ---
 
@@ -49,35 +49,76 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,c,js,ruby,py,bash&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=cpp,c,java,js,ruby,py,bash,r&theme=dark" alt="Languages" />
 
-**Systems, DevOps & observability**
+![x86-64 Assembly](https://img.shields.io/badge/x86--64-Assembly-555?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL%20%26%20PL%2FSQL-555?style=flat-square)
+![GDScript](https://img.shields.io/badge/GDScript-555?style=flat-square&logo=godotengine&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,git,github,githubactions,prometheus,grafana&theme=dark" alt="Systems and DevOps" />
+**Operating systems, DevOps & observability**
 
-**Databases & tools**
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,ansible,githubactions,prometheus,grafana&theme=dark" alt="Systems and DevOps" />
 
-<img src="https://skillicons.dev/icons?i=postgres,redis,mysql,godot,vscode,latex&theme=dark" alt="Databases and tools" />
+![AlmaLinux](https://img.shields.io/badge/AlmaLinux-0F4266?style=flat-square&logo=almalinux&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-CC2936?style=flat-square&logo=zabbix&logoColor=white)
+![RAID & LVM](https://img.shields.io/badge/RAID%20%26%20LVM-555?style=flat-square)
 
-**Security**
+**Databases**
 
-![fail2ban](https://img.shields.io/badge/fail2ban-SSH%20hardening-c62828?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-detection%20mapping-c62828?style=flat-square)
-![nftables](https://img.shields.io/badge/nftables-firewall-c62828?style=flat-square)
-![TLS](https://img.shields.io/badge/TLS-mkcert%20%7C%20HSTS%20%7C%20CSP-c62828?style=flat-square)
+<img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="Databases" />
+
+![Oracle Database](https://img.shields.io/badge/Oracle%20Database-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Oracle APEX](https://img.shields.io/badge/Oracle%20APEX-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+**Networking & security**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik%20RouterOS-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache%20HTTP%20Server-D22128?style=flat-square&logo=apache&logoColor=white)
+![TLS](https://img.shields.io/badge/TLS%20%2F%20HTTPS-c62828?style=flat-square)
+![fail2ban](https://img.shields.io/badge/fail2ban-c62828?style=flat-square)
+![nftables](https://img.shields.io/badge/nftables-c62828?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-c62828?style=flat-square)
+
+**Performance, concurrency & parallelism**
+
+![OpenMP](https://img.shields.io/badge/OpenMP-555?style=flat-square)
+![MPI](https://img.shields.io/badge/MPI-555?style=flat-square)
+![POSIX threads](https://img.shields.io/badge/POSIX%20threads-555?style=flat-square)
+![JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Phoronix](https://img.shields.io/badge/Phoronix%20Test%20Suite-555?style=flat-square)
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,latex,godot&theme=dark" alt="Tools" />
+
+![Flex & Bison](https://img.shields.io/badge/Flex%20%26%20Bison-555?style=flat-square&logo=gnu&logoColor=white)
+![UML](https://img.shields.io/badge/UML-Visual%20Paradigm-555?style=flat-square)
 
 ---
 
-### 📈 GitHub activity
+### 📚 What I've studied so far
 
-<div align="center">
+<details>
+<summary>Computer Engineering at the University of Granada — click to expand</summary>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=manuelmm11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelmm11&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<br>
 
-<img src="https://streak-stats.demolab.com?user=manuelmm11&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+| Area | Subjects |
+|---|---|
+| 💻 Programming | Programming Fundamentals, Programming Methodology (C++), Data Structures, Object-Oriented Programming & Design (Java, Ruby), Algorithm Design & Analysis |
+| ⚙️ Computer systems | Computer Technology & Organization, Computer Structure (x86-64 assembly), Computer Architecture (OpenMP), Operating Systems (C, POSIX), Concurrent & Distributed Systems |
+| 🧠 Artificial intelligence | Artificial Intelligence (search, A*, Minimax & alpha-beta pruning, intelligent agents in C++) |
+| 🗄️ Data & information systems | Database Fundamentals, Information Systems Design & Development (Oracle, PL/SQL, Python, APEX) |
+| 🏗️ Software engineering | Software Engineering Fundamentals (requirements, UML) |
+| 🌐 Networks & servers | Computer Networks (routing, DHCP, NAT, HTTP/HTTPS, TLS), Server Engineering (RAID/LVM, monitoring, automation, benchmarking) |
+| 🎨 Graphics | Computer Graphics (Godot) |
+| 📐 Theory & maths | Models of Computation (formal languages, Flex & Bison), Logic & Discrete Mathematics, Linear Algebra, Calculus, Statistics (R), Physics |
 
-</div>
+</details>
 
 ---
 
